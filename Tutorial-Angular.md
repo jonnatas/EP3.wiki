@@ -54,11 +54,23 @@ Para iniciar o servidor utiliza-se
 Caso queira abrir a página no navegador
 > ng server -o
 
-Inicialmente utilizamos o Angular-cli para criar um componente.
-> ng g c todos
-onde 'g' pode ser subsistido por 'generate' e c por 'component'
+Abra o arquivo index.html
 
-Agora é necessário importar o componente criado no componente base, em 'src/app/app.component.ts' escreva o seguinte código.
-> import {TodosComponent} from './todos/todos.component'
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gallery</title>
+  <base href="/">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root>Loading...</app-root>
+</body>
+</html>
+
+
 
 # ReStructuredText (ReST).
