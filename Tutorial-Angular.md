@@ -17,6 +17,7 @@ O CLI Angular é uma ferramenta de interface de linha de comando, que cria, gere
 # Contextualização da tecnologia
 O angular é dividido 8 principais blocos, Components, Diretivas, Roteamento, Serviços, Template, Metadata, Data Binding e Injeção de dependência.
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="GUN2fEK"><a href="//imgur.com/GUN2fEK"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 ![Modulos](http://imgur.com/a/bT8m2)
 [Fonte](http://i.imgur.com/GUN2fEK.png)
 
