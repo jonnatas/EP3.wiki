@@ -15,9 +15,15 @@ O CLI Angular é uma ferramenta de interface de linha de comando, que cria, gere
 > npm install -g @angular/cli
 
 # Contextualização da tecnologia
-O angular é dividido 
+O angular é dividido 8 principais blocos, Components, Diretivas, Roteamento, Serviços, Template, Metadata, Data Binding e Injeção de dependência.
 
+![Modulos](http://imgur.com/a/bT8m2)
+[Fonte](https://www.youtube.com/watch?v=tPOMG0D57S0&index=1&list=PLGxZ4Rq3BOBoSRcKWEdQACbUCNWLczg2G)
+
+Demonstração da comunicação da arquitetura disponível na documentação do Angular
 ![arquitetura](https://angular.io/generated/images/guide/architecture/overview2.png)
+[Fonte](https://angular.io/guide/architecture)
+
 # Mostra como seria o "Hello World" usando a tecnologia.
 
 # Aplicativo/componente proposto.
