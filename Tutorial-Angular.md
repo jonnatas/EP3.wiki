@@ -15,6 +15,10 @@ O CLI Angular é uma ferramenta de interface de linha de comando, que cria, gere
 > npm install -g @angular/cli
 
 # Contextualização da tecnologia
+O Angular 4, é uma evolução do angular 2, o qual foi reescrito em relação ao Angular 1 e não existiu um versão 3, Essas nomenclaturas tendem a se tornarem menos relevantes, uma vez que o angular pretende fazer atualizações a cada 6 meses e é desejável que esta categorização se torne menos relevante, e o Angular passe a ser tratado somente como Angular, como acontece com o Node, React, Vue etc.
+
+O Angular é um Framework open-source mantido pelo Google, que utiliza alguns dos principais conceitos para aumentar a produtividade no desenvolvimento Web, em aplicações que rodam no dentro do navegador do cliente, sendo que o Angular já foi desenvolvido pensando para que o desenvolvedor escreva a menor quantidade de código possível, isto ocorre em parte pelo fato do Angular ser orientado a components. 
+
 O angular é dividido 8 principais blocos, Components, Diretivas, Roteamento, Serviços, Template, Metadata, Data Binding e Injeção de dependência.
 
 ![Modulos](http://i.imgur.com/GUN2fEK.png)
