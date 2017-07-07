@@ -44,7 +44,9 @@ export class AppComponent {
 O aplicativo atualiza automaticamente.
 
 
-# Aplicativo/componente proposto.
+# Todo app.
+Essa secção apresenta um tutorial feito no angular, sobre um aplicativo no estilo de lista de tarefas.
+
 
 
 # ReStructuredText (ReST).
