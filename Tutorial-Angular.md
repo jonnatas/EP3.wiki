@@ -45,7 +45,14 @@ O aplicativo atualiza automaticamente.
 
 
 # Todo app.
-Essa secção apresenta um tutorial feito no angular, sobre um aplicativo no estilo de lista de tarefas.
+Essa secção apresenta um tutorial feito no angular, sobre um aplicativo de galeria de imagens.
+Criamos um novo projeto
+> ng new gallery
+
+Para iniciar o servidor utiliza-se
+> ng server
+Caso queira abrir a página no navegador
+> ng server -o
 
 Inicialmente utilizamos o Angular-cli para criar um componente.
 > ng g c todos
