@@ -54,23 +54,25 @@ Para iniciar o servidor utiliza-se
 Caso queira abrir a página no navegador
 > ng server -o
 
-Abra o arquivo index.html
+Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é um seletor, que pode ser configurado no arquivo app.component.ts
 
-`<!doctype html>`
-`<html lang="en">`
-`<head>`
-  `<meta charset="utf-8">`
-  `<title>Gallery</title>`
-  `<base href="/">`
-
-  `<meta name="viewport" content="width=device-width, initial-scale=1">`
-  `<link rel="icon" type="image/x-icon" href="favicon.ico">`
-`</head>`
+### index.html
 `<body>`
   `<app-root>Loading...</app-root>`
 `</body>`
-`</html>`
 
+### app.component.ts
+
+`import { Component } from '@angular/core';`
+
+`@Component({`
+  `selector: 'app-root',`
+  `templateUrl: './app.component.html',`
+  `styleUrls: ['./app.component.css']`
+`})`
+`export class AppComponent {`
+  `title = 'Gallery works!';`
+`}`
 
 
 # ReStructuredText (ReST).
