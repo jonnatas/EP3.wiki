@@ -45,7 +45,7 @@ O aplicativo atualiza automaticamente.
 
 
 # Todo app.
-Essa secção apresenta um tutorial feito no angular, sobre um aplicativo de galeria de imagens.
+Essa secção apresenta um tutorial feito no angular, sobre um aplicativo single page para modificação de texto sem a utilização de javascript.
 Criamos um novo projeto
 > ng new gallery
 
@@ -54,7 +54,7 @@ Para iniciar o servidor utiliza-se
 Caso queira abrir a página no navegador
 > ng server -o
 
-Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é um seletor, que pode ser configurado no arquivo app.component.ts
+Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é um componente, que pode ser configurado no arquivo app.component.ts
 
 ### index.html
 `<body>`
@@ -74,5 +74,150 @@ Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é u
   `title = 'Gallery works!';`
 `}`
 
+Vamos iniciar alterando o app.component.html, inserindo um input e uma lista, onde será inserido e exibido o texto modificado.
+
+<!--The whole content below can be removed with the new code.-->
+<div class="main">
+  <div class="addItem">
+    <h1>Item's List</h1>
+    <input placeholder="Add Item" class="addText">
+    <button>Add</button>
+  </div>
+  <ul>
+    <li>
+      Abc
+      <span>Item</span>
+    </li>
+  </ul>
+</div>
+
+Opcionalmente podemos configurar o css no arquivo app.components.css, o estudo de css foge do escopo do trabalho.
+.main {
+    width: 500px;
+    text-align: center;
+    margin: 0 auto;
+    border: 2px solid #d7d7d7;
+    border-bottom: 0px;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+h1 {
+    text-align: center;
+    background-color: #5c8297;
+    padding: 30px 0px;
+    margin-top: 0px;
+    color: white;
+}
+
+
+ 
+.addText {
+    width: 80%;
+    height: 30px;
+    padding:  5px;
+    font-size: 20px;
+}
+
+.addItem button {
+    height: 45px;
+    width: 50px;
+    padding: 5px;
+}
+
+ul {
+    list-style: none;
+    font-size: 20px;
+    color: white;
+    margin-left: -40px;
+    margin-bottom: 0px; 
+}
+
+li {
+    border-bottom: 1px solid #bfbfbf;
+    background-color: #004d40;
+    padding: 10px 0px;
+    margin-bottom: 5px;
+}
+
+span {
+    cursor: pointer;
+    position: relative;
+    float: right;
+    margin-right: 10px;
+}
+
+
+## NgFor
+vamos agora modificar nosso componente, no arquivo app.component.ts, em App component inserimos os itens que serão inseridos e percorridos.
+
+export class AppComponent {
+ items = ['Angular', 'React', 'Vue', 'Ember', 'Outro'];
+}
+
+Estes 'items' normalmente são dinâmicos fornecidos pelo backend da aplicação.
+
+Agora precisamos exibi-los na tela, para isto alteramos o arquivo app.component.html
+  <ul>
+    <li *ngFor = "let i of items">
+      {{i}}
+      <span>x</span>
+    </li>
+  </ul>
+
+Utilizamos o ngFor para percorrer a lista de itens definidos anteriormente no componente, basicamente utilizamos o "let i of items" e imprimios os dados de i em {{i}}.
+
+## ngModule
+Vamos agora criar um ngModule, este permite organizar a aplicação através de módulos, em app.components.ts.
+Dentro do AppComponent criamos um novo item.
+
+export class AppComponent {
+ items = ['Angular', 'React', 'Vue', 'Ember', 'Outro'];
+ 
+ newItem ="";
+ pushItem = function() {
+   if(this.newItem != ""){
+     this.items.push(this.newItem);
+     this.newItem = "";
+   }
+ }
+}
+
+Criamos aqui um module newItem em branco
+ newItem ="";
+e utilizarmos uma função 'pushItem' que verifica se o 'newItem' não estiver vazio, defini o valor do newItem no valor inserido no mesmo, ou seja sobeescreve o valor atual, caso este não esteja vazio.
+
+Então no app.component.html inserimos o ngModel] definido no input
+
+<h1>Item's List</h1>
+<input [(ngModel)] = "newItem" placeholder="Add Item" class="addText">
+<button>Add</button>
+
+Para o ngModel funcionar devemos importar o FormsModule no app.module.ts
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+
+  imports: [
+    BrowserModule,
+    AlertModule,
+    FormsModule,
+  ],
+
+Agora precisamos chamaremos a função pushItem() no botão.
+
+<button (click) = "pushItem()">Add</button>
+
+
+Agora para remover os itens, criamos uma segunda função 'removeItem', no arquivo app.components.ts
+
+ removeItem = function(index) {
+   this.items.splice(index, 1);
+ }
+
+Para a exclusão utilizamos o índice do item na lista e passamos como argumento para a função.
+  <ul>
+    <li *ngFor = 'let i of items; let ind = index'>
+      {{i}}
+      <span (click) = "removeItem(ind)">x</span>
+    </li>
+  </ul>
 
 # ReStructuredText (ReST).
