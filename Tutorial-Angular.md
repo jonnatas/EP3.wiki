@@ -14,9 +14,10 @@ O CLI Angular é uma ferramenta de interface de linha de comando, que cria, gere
 
 > npm install -g @angular/cli
 
-
 # Contextualização da tecnologia
+O angular é dividido 
 
+![arquitetura](https://angular.io/generated/images/guide/architecture/overview2.png)
 # Mostra como seria o "Hello World" usando a tecnologia.
 
 # Aplicativo/componente proposto.
