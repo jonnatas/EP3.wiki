@@ -47,6 +47,11 @@ O aplicativo atualiza automaticamente.
 # Todo app.
 Essa secção apresenta um tutorial feito no angular, sobre um aplicativo no estilo de lista de tarefas.
 
+Inicialmente utilizamos o Angular-cli para criar um componente.
+> ng g c todos
+onde 'g' pode ser subsistido por 'generate' e c por 'component'
 
+Agora é necessário importar o componente criado no componente base, em 'src/app/app.component.ts' escreva o seguinte código.
+> import {TodosComponent} from './todos/todos.component'
 
 # ReStructuredText (ReST).
