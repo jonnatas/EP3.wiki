@@ -57,9 +57,12 @@ Caso queira abrir a página no navegador
 Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é um componente, que pode ser configurado no arquivo app.component.ts
 
 ### index.html
+
+```
 `<body>`
   `<app-root>Loading...</app-root>`
 `</body>`
+```
 
 ### app.component.ts
 
