@@ -59,9 +59,9 @@ Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é u
 ### index.html
 
 ```
-`<body>`
-  `<app-root>Loading...</app-root>`
-`</body>`
+<body>
+  <app-root>Loading...</app-root>
+</body>
 ```
 
 ### app.component.ts
