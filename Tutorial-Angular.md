@@ -249,10 +249,23 @@ Depois que seu aplicativo estiver finalizado é hora de coloca-lo online, o angu
 
 Este comando criara uma pasta chamada 'dist', esta página cotem os arquivos gerados pelo Angular prontos para serem utilizados em produção.
 
-Agora utilizaremos o github.io como servidor das nossas páginas, para isso precisamos instalar o pacote 'angular-cli-ghpages', no terminal digite.
+Para o deploy utilizaremos o host do "firebase", é necessário criar uma conta na plataforma.
 
-> npm i -g angular-cli-ghpages
+Para instalar o pacote responsável pelo deploy digite no terminal
+> npm i -g firebase-tools
 
+Realize o login
 
+> firebase login
 
-# ReStructuredText (ReST).
+inicialize o firebase
+
+> firebase login
+
+Selecione a opção "hosting"
+
+Selecione a pasta 'dist'
+E apos execulte o deploy
+
+>firebase deploy
+
