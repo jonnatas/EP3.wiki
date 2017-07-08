@@ -65,20 +65,21 @@ Abra o arquivo index.html, e você vera uma linha contendo um app-root isso é u
 ```
 
 ### app.component.ts
+```
+import { Component } from '@angular/core';
 
-`import { Component } from '@angular/core';`
-
-`@Component({`
-  `selector: 'app-root',`
-  `templateUrl: './app.component.html',`
-  `styleUrls: ['./app.component.css']`
-`})`
-`export class AppComponent {`
-  `title = 'Gallery works!';`
-`}`
-
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  title = 'Gallery works!';
+}
+```
 Vamos iniciar alterando o app.component.html, inserindo um input e uma lista, onde será inserido e exibido o texto modificado.
 
+```
 <!--The whole content below can be removed with the new code.-->
 <div class="main">
   <div class="addItem">
@@ -93,8 +94,9 @@ Vamos iniciar alterando o app.component.html, inserindo um input e uma lista, on
     </li>
   </ul>
 </div>
-
+```
 Opcionalmente podemos configurar o css no arquivo app.components.css, o estudo de css foge do escopo do trabalho.
+```
 .main {
     width: 500px;
     text-align: center;
@@ -148,24 +150,28 @@ span {
     float: right;
     margin-right: 10px;
 }
-
+```
 
 ## NgFor
 vamos agora modificar nosso componente, no arquivo app.component.ts, em App component inserimos os itens que serão inseridos e percorridos.
 
+```
 export class AppComponent {
  items = ['Angular', 'React', 'Vue', 'Ember', 'Outro'];
 }
+```
 
 Estes 'items' normalmente são dinâmicos fornecidos pelo backend da aplicação.
 
 Agora precisamos exibi-los na tela, para isto alteramos o arquivo app.component.html
-  <ul>
+```  
+<ul>
     <li *ngFor = "let i of items">
       {{i}}
       <span>x</span>
     </li>
-  </ul>
+</ul>
+```
 
 Utilizamos o ngFor para percorrer a lista de itens definidos anteriormente no componente, basicamente utilizamos o "let i of items" e imprimios os dados de i em {{i}}.
 
@@ -173,6 +179,7 @@ Utilizamos o ngFor para percorrer a lista de itens definidos anteriormente no co
 Vamos agora criar um ngModule, este permite organizar a aplicação através de módulos, em app.components.ts.
 Dentro do AppComponent criamos um novo item.
 
+```
 export class AppComponent {
  items = ['Angular', 'React', 'Vue', 'Ember', 'Outro'];
  
@@ -184,6 +191,7 @@ export class AppComponent {
    }
  }
 }
+```
 
 Criamos aqui um module newItem em branco
  newItem ="";
@@ -191,11 +199,15 @@ e utilizarmos uma função 'pushItem' que verifica se o 'newItem' não estiver v
 
 Então no app.component.html inserimos o ngModel] definido no input
 
+```
 <h1>Item's List</h1>
 <input [(ngModel)] = "newItem" placeholder="Add Item" class="addText">
 <button>Add</button>
+```
 
 Para o ngModel funcionar devemos importar o FormsModule no app.module.ts
+
+```
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
   imports: [
@@ -203,24 +215,31 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
     AlertModule,
     FormsModule,
   ],
+```
 
 Agora precisamos chamaremos a função pushItem() no botão.
 
+```
 <button (click) = "pushItem()">Add</button>
-
+```
 
 Agora para remover os itens, criamos uma segunda função 'removeItem', no arquivo app.components.ts
 
+```
  removeItem = function(index) {
    this.items.splice(index, 1);
  }
+```
 
 Para a exclusão utilizamos o índice do item na lista e passamos como argumento para a função.
+
+```
   <ul>
     <li *ngFor = 'let i of items; let ind = index'>
       {{i}}
       <span (click) = "removeItem(ind)">x</span>
     </li>
   </ul>
+```
 
 # ReStructuredText (ReST).
