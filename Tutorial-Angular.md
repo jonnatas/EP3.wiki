@@ -45,7 +45,8 @@ O aplicativo atualiza automaticamente.
 
 
 # Todo app.
-Essa secção apresenta um tutorial feito no angular, sobre um aplicativo single page para modificação de texto sem a utilização de javascript.
+Essa secção apresenta um tutorial feito no angular, sobre um aplicativo single page para modificação de texto sem a utilização de javascript, você pode acessa-lo na seguinte url [App exemplo](https://app3-cb8d6.firebaseapp.com/)
+
 Criamos um novo projeto
 > ng new gallery
 
