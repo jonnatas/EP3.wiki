@@ -242,4 +242,17 @@ Para a exclusão utilizamos o índice do item na lista e passamos como argumento
   </ul>
 ```
 
+## Deploy
+Depois que seu aplicativo estiver finalizado é hora de coloca-lo online, o angular já possui os mecanismos necessários para execução desta tarefa de modo bem otimizado, para realizar o deploy primeiro empacotamos nosso app.
+
+> ng build --prod
+
+Este comando criara uma pasta chamada 'dist', esta página cotem os arquivos gerados pelo Angular prontos para serem utilizados em produção.
+
+Agora utilizaremos o github.io como servidor das nossas páginas, para isso precisamos instalar o pacote 'angular-cli-ghpages', no terminal digite.
+
+> npm i -g angular-cli-ghpages
+
+
+
 # ReStructuredText (ReST).
